@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "i18next": "25.4.1",
     "i18next-browser-languagedetector": "^8.2.0",
     "react": "^19.1.0",
