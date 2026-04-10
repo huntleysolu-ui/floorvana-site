@@ -66,7 +66,7 @@ export default defineConfig({
   base,
   build: {
     sourcemap: true,
-    outDir: "out",
+    outDir: "dist",
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
