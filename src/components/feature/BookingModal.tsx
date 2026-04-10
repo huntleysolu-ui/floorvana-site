@@ -73,7 +73,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
           </button>
         </div>
 
-        <form 
+        <form
           id="booking-form"
           data-readdy-form
           onSubmit={handleSubmit}
