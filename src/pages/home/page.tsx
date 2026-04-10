@@ -1,5 +1,4 @@
 import { useState, useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
 import BookingModal from '../../components/feature/BookingModal';
 import MobileNav from '../home/components/MobileNav';
 
